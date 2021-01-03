@@ -69,5 +69,5 @@ This plugins output is suitable for use with [StereoMate](https://github.com/ste
     + This is because the image is open in an ImageWindowWithPanel, and direct modification is necessary to simply update the image without re-opening the large image window.
     
     
-Therefore this plugin **directly modifies the input image, for use with StereoMate Threshold Manager Plugin:**
+Therefore this plugin **directly modifies the input image, for use with StereoMate Threshold Manager Plugin.**
 
