@@ -36,7 +36,7 @@ Open the image in imagej:
 * `File > Open Samples > Confocal Series`
 
 <p align="center">
-  <img width="203" height="168" src="images/confocal-raw.jpg">
+  <img width="411" height="481" src="images/confocal-raw.jpg">
 </p>
 
 
@@ -46,12 +46,12 @@ Run High-Pass Gaussian Filter:
 
 
 <p align="center">
-  <img width="203" height="168" src="images/confocal-hpg2.jpg">
+  <img width="410" height="481" src="images/confocal-hpg2.jpg">
 </p>
 
 * Sigma X, Y, Z: 4
 
 <p align="center">
-  <img width="203" height="168" src="images/confocal-hpg4.jpg">
+  <img width="410" height="481" src="images/confocal-hpg4.jpg">
 </p>
 
