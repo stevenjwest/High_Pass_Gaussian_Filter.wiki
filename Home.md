@@ -55,3 +55,16 @@ Run High-Pass Gaussian Filter:
   <img width="410" height="481" src="images/confocal-hpg4.jpg">
 </p>
 
+
+# Applications
+
+
+This plugins output is suitable for use with [StereoMate](https://github.com/stevenjwest/StereoMate):
+
+* The [SM Threshold Manager](https://github.com/stevenjwest/StereoMate/wiki/StereoMate-Threshold-Manager) requires that the output of a plugin modifies DIRECTLY the input image data:
+
+    + This is because the image is open in an ImageWindowWithPanel, and direct modification is necessary to simply update the image without re-opening the large image window.
+    
+    
+Therefore this plugin **directly modifies the input image, for use with StereoMate Threshold Manager Plugin:**
+
