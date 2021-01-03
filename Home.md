@@ -56,6 +56,9 @@ Run High-Pass Gaussian Filter:
 </p>
 
 
+NOTE: More signal is passed passed with a higher radius - this is because the low-pass image created from a larger radius gaussian kernel will result in more blurring, and therefore more high-frequency content will be passed into the resultant image.
+
+
 # Applications
 
 
