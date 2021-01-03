@@ -15,9 +15,14 @@ Welcome to the High_Pass_Gaussian_Filter wiki!
 
 * The plugin presents an initial dialog, where the `X Y Z sigma` levels can be set:
 
+    + These are the RADII in each dimension of the image of the gaussian function to be applied to the image.
 
+    + The gaussian function is applied to a copy of the image, and this result is SUBTRACTED from the original.
+
+    + Thus, the plugin acts as a high-pass gaussian filter - subtracting the low-pass result from the initial gaussian filtering.
 
 
 <p align="center">
   <img width="203" height="168" src="images/01_dialog.jpg">
 </p>
+
