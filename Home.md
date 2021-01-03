@@ -13,6 +13,11 @@ Welcome to the High_Pass_Gaussian_Filter wiki!
 ## Usage Guide
 
 
+* The plugin presents an initial dialog, where the `X Y Z sigma` levels can be set:
+
+
+
+
 <p align="center">
   <img width="203" height="168" src="images/01_dialog.jpg">
 </p>
